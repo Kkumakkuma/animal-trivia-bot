@@ -1,0 +1,170 @@
+{
+  "author": "claude",
+  "animal_key": "reindeer_blue_eyes",
+  "display": "Reindeer",
+  "single": "reindeer",
+  "category": "mammal",
+  "angle": "anatomy_superpower",
+  "format": "why_question",
+  "hook": "REINDEER EYES SHINE BLUE IN WINTER",
+  "intro": "An Arctic reindeer's eyes shine gold in summer and deep blue in winter, and that change may help it see in the dark.",
+  "facts": [
+    "The color comes from a mirror layer behind the retina, the one that makes animal eyes glow in headlights. In summer, it's gold.",
+    "In the Arctic winter, the sun can stay below the horizon for weeks. Reindeer pupils stay wide open, which likely raises pressure inside the eye.",
+    "That pressure seems to squeeze the mirror's fibers closer together, turning it blue. The blue mirror sends less light straight back out and may scatter more inside the eye.",
+    "The 2013 team measured stronger winter responses to light, which could help spot predators in the dark. A 2024 review says a true sensitivity boost isn't proven yet."
+  ],
+  "outro": "So the blue shift is real, but how much it helps is still being worked out.",
+  "title_en": "Why Do Reindeer Eyes Shine Blue in Winter? 🤯",
+  "title_ko": "순록 눈은 왜 겨울에 파랗게 빛날까? 🤯",
+  "description_en": "Arctic reindeer have a tapetum lucidum, the reflective layer behind the retina that makes animal eyes shine when light hits them in the dark. It is golden in summer and deep blue in winter (Stokkan et al., Proceedings of the Royal Society B, 2013). In winter their pupils stay dilated, which probably blocks drainage from the eye and raises the pressure inside it; this may compress the collagen in the tapetum and shift its reflection to blue. The blue tapetum reflects less light straight back out and may scatter more of it through the photoreceptors. The 2013 study found significantly higher retinal sensitivity in winter animals and suggested a cost in sharpness, but a 2024 review found no conclusive evidence of a seasonal shift in absolute retinal sensitivity and described the blue shift as a likely passive result of prolonged pupil dilation (Tyler et al., Functional Ecology 2024). #reindeer #animals #arctic #christmas #animalfacts",
+  "description_ko": "북극 순록의 망막 뒤에는 빛을 반사하는 층(휘판, tapetum lucidum)이 있어 어둠 속에서 빛을 받으면 눈이 빛나 보입니다. 이 층은 여름에는 금색, 겨울에는 짙은 파란색입니다(Stokkan 외, Proceedings of the Royal Society B, 2013). 겨울에는 동공이 계속 열려 있어 눈 속 액체가 잘 빠지지 못하고 안압이 올라가는 것으로 보이며, 이 압력이 휘판의 콜라겐을 눌러 반사색을 파랗게 바꾸는 것일 수 있습니다. 파란 휘판은 빛을 곧장 밖으로 덜 돌려보내고 시세포 사이로 더 흩뜨리는 것으로 보입니다. 2013년 연구는 겨울 순록의 망막 감도가 뚜렷하게 높았다고 보고하며 선명도가 대가일 수 있다고 봤지만, 2024년 종설은 망막의 절대 감도가 계절에 따라 바뀐다는 확실한 증거는 없고, 파란색 변화는 동공이 오래 열려 있어 생기는 수동적 결과로 보인다고 평가했습니다(Tyler 외, Functional Ecology 2024). #순록 #동물 #북극 #크리스마스 #동물상식",
+  "comment": "Gold summer eyes or blue winter eyes: which would you want on a dark December night? 🦌",
+  "tags": [
+    "shorts",
+    "animals",
+    "reindeer",
+    "christmas",
+    "arctic",
+    "animal eyes",
+    "animal facts",
+    "winter",
+    "did you know",
+    "trivia"
+  ],
+  "pexels_keywords": [
+    "reindeer",
+    "reindeer snow",
+    "reindeer herd",
+    "reindeer close up",
+    "reindeer winter",
+    "reindeer lapland"
+  ],
+  "fact_keywords": [
+    "reindeer close up",
+    "reindeer winter",
+    "reindeer snow",
+    "reindeer herd"
+  ],
+  "localizations": {
+    "ko": {
+      "title": "순록 눈은 왜 겨울에 파랗게 빛날까? 🤯",
+      "description": "북극 순록의 망막 뒤에는 빛을 반사하는 층(휘판, tapetum lucidum)이 있어 어둠 속에서 빛을 받으면 눈이 빛나 보입니다. 이 층은 여름에는 금색, 겨울에는 짙은 파란색입니다(Stokkan 외, Proceedings of the Royal Society B, 2013). 겨울에는 동공이 계속 열려 있어 눈 속 액체가 잘 빠지지 못하고 안압이 올라가는 것으로 보이며, 이 압력이 휘판의 콜라겐을 눌러 반사색을 파랗게 바꾸는 것일 수 있습니다. 파란 휘판은 빛을 곧장 밖으로 덜 돌려보내고 시세포 사이로 더 흩뜨리는 것으로 보입니다. 2013년 연구는 겨울 순록의 망막 감도가 뚜렷하게 높았다고 보고하며 선명도가 대가일 수 있다고 봤지만, 2024년 종설은 망막의 절대 감도가 계절에 따라 바뀐다는 확실한 증거는 없고, 파란색 변화는 동공이 오래 열려 있어 생기는 수동적 결과로 보인다고 평가했습니다(Tyler 외, Functional Ecology 2024). #순록 #동물 #북극 #크리스마스 #동물상식"
+    },
+    "ja": {
+      "title": "トナカイの目はなぜ冬に青く光るの？🤯",
+      "description": "北極圏のトナカイの網膜の後ろには、光を反射する層（タペタム）があり、暗い所で光が当たると目が光って見えます。この層は夏は金色、冬は深い青色になります（Stokkan ほか, Proceedings of the Royal Society B, 2013年）。冬は瞳孔が開いたままになるため、目の中の液体の排出がさまたげられて眼圧が上がると考えられ、この圧力がタペタムのコラーゲンを押し縮めて反射を青くしているのかもしれません。青いタペタムは光をまっすぐ外へ返す量が少なく、視細胞の間により多く光を散らすと考えられています。2013年の研究は冬のトナカイの網膜感度がはっきり高かったと報告し、鮮明さが代償になる可能性を示しましたが、2024年の総説は、網膜の絶対感度が季節で変わるという決定的な証拠はなく、青への変化は瞳孔が長く開いていることによる受動的な結果とみられると評価しています（Tyler ほか, Functional Ecology 2024年）。#トナカイ #動物 #北極 #クリスマス #動物雑学"
+    },
+    "es": {
+      "title": "¿Por qué los ojos de los renos brillan azules en invierno? 🤯",
+      "description": "Los renos del Ártico tienen un tapetum lucidum, la capa reflectante detrás de la retina que hace brillar los ojos de los animales cuando les da la luz en la oscuridad. Es dorado en verano y azul intenso en invierno (Stokkan et al., Proceedings of the Royal Society B, 2013). En invierno sus pupilas permanecen dilatadas, lo que probablemente bloquea el drenaje del ojo y eleva la presión interna; eso podría comprimir el colágeno del tapetum y desplazar su reflejo hacia el azul. El tapetum azul devuelve menos luz directamente hacia fuera y podría dispersar más entre los fotorreceptores. El estudio de 2013 halló una sensibilidad retiniana claramente mayor en los renos de invierno y sugirió un costo en nitidez, pero una revisión de 2024 no encontró pruebas concluyentes de un cambio estacional en la sensibilidad retiniana absoluta y describió el cambio a azul como un resultado probablemente pasivo de la dilatación prolongada de la pupila (Tyler et al., Functional Ecology 2024). #reno #renos #animales #artico #navidad"
+    },
+    "pt": {
+      "title": "Por que os olhos das renas brilham azuis no inverno? 🤯",
+      "description": "As renas do Ártico têm um tapetum lucidum, a camada refletora atrás da retina que faz os olhos dos animais brilharem quando a luz bate neles no escuro. Ele é dourado no verão e azul profundo no inverno (Stokkan et al., Proceedings of the Royal Society B, 2013). No inverno, as pupilas ficam dilatadas, o que provavelmente bloqueia a drenagem do olho e aumenta a pressão interna; isso pode comprimir o colágeno do tapetum e deslocar o reflexo para o azul. O tapetum azul devolve menos luz diretamente para fora e pode espalhar mais luz entre os fotorreceptores. O estudo de 2013 encontrou sensibilidade da retina bem maior nas renas no inverno e sugeriu um custo em nitidez, mas uma revisão de 2024 não encontrou evidência conclusiva de mudança sazonal na sensibilidade absoluta da retina e descreveu a mudança para o azul como provável resultado passivo da dilatação prolongada da pupila (Tyler et al., Functional Ecology 2024). #rena #renas #animais #artico #natal"
+    },
+    "de": {
+      "title": "Warum leuchten Rentieraugen im Winter blau? 🤯",
+      "description": "Arktische Rentiere haben ein Tapetum lucidum, die reflektierende Schicht hinter der Netzhaut, die Tieraugen leuchten lässt, wenn im Dunkeln Licht darauf fällt. Es ist im Sommer golden und im Winter tiefblau (Stokkan et al., Proceedings of the Royal Society B, 2013). Im Winter bleiben die Pupillen geweitet, was wahrscheinlich den Abfluss aus dem Auge blockiert und den Augeninnendruck erhöht; das könnte das Kollagen im Tapetum zusammendrücken und die Reflexion ins Blaue verschieben. Das blaue Tapetum wirft weniger Licht direkt zurück und streut womöglich mehr durch die Fotorezeptoren. Die Studie von 2013 fand bei Rentieren im Winter eine deutlich höhere Netzhautempfindlichkeit und vermutete einen Preis bei der Schärfe, doch eine Übersichtsarbeit von 2024 fand keinen schlüssigen Beleg für eine jahreszeitliche Änderung der absoluten Netzhautempfindlichkeit und beschrieb die Blauverschiebung als wahrscheinlich passive Folge der lang anhaltend geweiteten Pupille (Tyler et al., Functional Ecology 2024). #rentier #rentiere #tiere #arktis #weihnachten"
+    },
+    "fr": {
+      "title": "Pourquoi les yeux des rennes brillent-ils en bleu en hiver ? 🤯",
+      "description": "Les rennes de l'Arctique ont un tapetum lucidum, la couche réfléchissante située derrière la rétine qui fait briller les yeux des animaux quand une lumière les éclaire dans le noir ; il est doré en été et bleu profond en hiver (Stokkan et al., Proceedings of the Royal Society B, 2013). En hiver, leurs pupilles restent dilatées, ce qui bloque probablement l'évacuation du liquide de l'œil et augmente la pression intraoculaire ; cela pourrait comprimer le collagène du tapetum et décaler son reflet vers le bleu. Le tapetum bleu renvoie moins de lumière directement vers l'extérieur et pourrait en diffuser davantage entre les photorécepteurs. L'étude de 2013 a trouvé une sensibilité rétinienne nettement plus élevée chez les rennes en hiver et suggéré une perte de netteté, mais une synthèse de 2024 n'a trouvé aucune preuve concluante d'un changement saisonnier de la sensibilité rétinienne absolue et décrit le passage au bleu comme une conséquence probablement passive de la dilatation prolongée de la pupille (Tyler et al., Functional Ecology 2024). #renne #rennes #animaux #arctique #noel"
+    },
+    "hi": {
+      "title": "सर्दियों में रेनडियर की आँखें नीली क्यों चमकती हैं? 🤯",
+      "description": "आर्कटिक के रेनडियर की आँख में रेटिना के पीछे एक परावर्तक परत (टेपेटम ल्यूसिडम) होती है, जिससे अँधेरे में रोशनी पड़ने पर जानवरों की आँखें चमकती हैं। यह परत गर्मियों में सुनहरी और सर्दियों में गहरी नीली होती है (Stokkan et al., Proceedings of the Royal Society B, 2013)। सर्दियों में पुतलियाँ फैली रहती हैं, जिससे संभवतः आँख का तरल ठीक से बाहर नहीं निकल पाता और आँख के अंदर दबाव बढ़ जाता है; यह दबाव टेपेटम के कोलेजन को दबाकर उसकी चमक को नीला कर सकता है। नीला टेपेटम कम रोशनी सीधे बाहर लौटाता है और शायद ज़्यादा रोशनी प्रकाश-ग्राही कोशिकाओं में बिखेरता है। 2013 के अध्ययन में सर्दियों वाले रेनडियर की रेटिना की संवेदनशीलता साफ़ तौर पर ज़्यादा मिली और स्पष्टता घटने की संभावना बताई गई, लेकिन 2024 की एक समीक्षा को रेटिना की असल संवेदनशीलता में मौसमी बदलाव का पक्का सबूत नहीं मिला, और उसने नीले बदलाव को पुतली के लंबे समय तक फैले रहने का संभवतः अपने-आप होने वाला नतीजा बताया (Tyler et al., Functional Ecology 2024)। #reindeer #animals #रेनडियर #जानवर #रोचकतथ्य"
+    }
+  },
+  "captions": {
+    "ko": [
+      "북극 순록의 눈은 여름엔 금색, 겨울엔 짙은 파란색으로 빛납니다. 이 변화가 어둠 속에서 보는 데 도움이 될 수 있습니다.",
+      "이 색은 망막 뒤의 거울 같은 층에서 나옵니다. 동물 눈이 자동차 불빛에 번쩍이게 만드는 바로 그 층입니다. 여름엔 이 층이 금색입니다.",
+      "북극의 겨울엔 해가 몇 주씩 지평선 위로 뜨지 않기도 합니다. 순록의 동공은 계속 활짝 열려 있고, 그 때문에 눈 속 압력이 올라가는 것으로 보입니다.",
+      "그 압력이 거울층의 섬유를 더 촘촘하게 눌러 파랗게 바꾸는 것으로 보입니다. 파란 거울은 빛을 곧장 밖으로 덜 돌려보내고, 눈 안에서 더 흩뜨릴 수 있습니다.",
+      "2013년 연구진은 겨울에 빛에 대한 반응이 더 강하다고 측정했고, 이는 어둠 속에서 포식자를 알아채는 데 도움이 될 수 있습니다. 다만 2024년 종설은 감도가 실제로 높아진다는 건 아직 증명되지 않았다고 봅니다.",
+      "파랗게 바뀌는 건 사실이지만, 그게 얼마나 도움이 되는지는 아직 밝혀지는 중입니다."
+    ],
+    "ja": [
+      "北極圏のトナカイの目は、夏は金色に、冬は深い青色に光ります。この変化が、暗い中で見るのに役立っているのかもしれません。",
+      "この色は、網膜の後ろにある鏡のような層から来ています。車のライトで動物の目が光るのは、この層があるからです。夏、この層は金色です。",
+      "北極圏の冬は、太陽が何週間も地平線の上に出ないことがあります。トナカイの瞳孔は大きく開いたままで、そのため目の中の圧力が上がると考えられています。",
+      "その圧力で鏡の層の繊維がぎゅっと詰まり、青く変わるようです。青い鏡は光をまっすぐ外へ返す量が減り、目の中により多く散らしているのかもしれません。",
+      "2013年の研究チームは、冬のほうが光への反応が強いことを測定しました。暗闇で捕食者に気づくのに役立つ可能性があります。ただ2024年の総説は、感度が本当に上がるかはまだ証明されていないとしています。",
+      "青く変わるのは本当ですが、それがどれほど役立つのかは、まだ研究が続いています。"
+    ],
+    "es": [
+      "Los ojos de un reno del Ártico brillan en dorado en verano y en azul intenso en invierno, y ese cambio podría ayudarle a ver en la oscuridad.",
+      "El color viene de una capa como un espejo detrás de la retina, la que hace que los ojos de los animales brillen con los faros. En verano es dorada.",
+      "En el invierno ártico, el sol puede pasar semanas sin salir sobre el horizonte. Las pupilas del reno se quedan muy abiertas, y eso probablemente aumenta la presión dentro del ojo.",
+      "Esa presión parece comprimir más juntas las fibras del espejo, volviéndolo azul. El espejo azul devuelve menos luz directamente hacia fuera y podría dispersar más dentro del ojo.",
+      "El equipo de 2013 midió respuestas más fuertes a la luz en invierno, lo que podría ayudar a detectar depredadores en la oscuridad. Pero una revisión de 2024 dice que un aumento real de sensibilidad aún no está demostrado.",
+      "Así que el cambio a azul es real, pero cuánto ayuda todavía se está estudiando."
+    ],
+    "pt": [
+      "Os olhos de uma rena do Ártico brilham em dourado no verão e em azul profundo no inverno, e essa mudança pode ajudá-la a enxergar no escuro.",
+      "A cor vem de uma camada que funciona como espelho atrás da retina, a mesma que faz olhos de animais brilharem sob faróis. No verão, ela é dourada.",
+      "No inverno ártico, o sol pode passar semanas sem aparecer acima do horizonte. As pupilas da rena ficam bem abertas, o que provavelmente aumenta a pressão dentro do olho.",
+      "Essa pressão parece comprimir mais as fibras do espelho, deixando-o azul. O espelho azul devolve menos luz direto para fora e pode espalhar mais luz dentro do olho.",
+      "A equipe de 2013 mediu respostas mais fortes à luz no inverno, o que poderia ajudar a perceber predadores no escuro. Mas uma revisão de 2024 diz que um aumento real de sensibilidade ainda não foi comprovado.",
+      "Então a mudança para o azul é real, mas o quanto ela ajuda ainda está sendo estudado."
+    ],
+    "de": [
+      "Die Augen eines arktischen Rentiers leuchten im Sommer golden und im Winter tiefblau, und dieser Wechsel könnte dem Tier helfen, im Dunkeln zu sehen.",
+      "Die Farbe stammt von einer spiegelnden Schicht hinter der Netzhaut, derselben, die Tieraugen im Scheinwerferlicht leuchten lässt. Im Sommer ist sie golden.",
+      "Im arktischen Winter kann die Sonne wochenlang unter dem Horizont bleiben. Die Pupillen der Rentiere bleiben weit geöffnet, was wahrscheinlich den Druck im Auge erhöht.",
+      "Dieser Druck scheint die Fasern des Spiegels enger zusammenzudrücken, wodurch der Spiegel blau wird. Der blaue Spiegel wirft weniger Licht direkt zurück und streut womöglich mehr davon im Auge.",
+      "Das Team von 2013 maß im Winter stärkere Reaktionen auf Licht, was helfen könnte, Raubtiere im Dunkeln zu bemerken. Eine Übersichtsarbeit von 2024 sagt aber, dass eine echte Empfindlichkeitssteigerung noch nicht belegt ist.",
+      "Die Blauverschiebung ist also echt, aber wie viel sie nützt, wird noch erforscht."
+    ],
+    "fr": [
+      "Les yeux d'un renne de l'Arctique brillent d'un éclat doré en été et bleu profond en hiver, et ce changement pourrait l'aider à voir dans le noir.",
+      "La couleur vient d'une couche qui agit comme un miroir derrière la rétine, celle qui fait briller les yeux des animaux dans les phares. En été, elle est dorée.",
+      "Durant l'hiver arctique, le soleil peut rester sous l'horizon pendant des semaines. Les pupilles des rennes restent grandes ouvertes, ce qui augmente probablement la pression dans l'œil.",
+      "Cette pression semble resserrer les fibres du miroir, qui devient bleu. Le miroir bleu renvoie moins de lumière directement vers l'extérieur et pourrait en diffuser davantage dans l'œil.",
+      "L'équipe de 2013 a mesuré des réponses plus fortes à la lumière en hiver, ce qui pourrait aider à repérer des prédateurs dans le noir. Mais une synthèse de 2024 estime qu'un vrai gain de sensibilité n'est pas encore prouvé.",
+      "Le passage au bleu est donc réel, mais on cherche encore à savoir à quel point il aide."
+    ],
+    "hi": [
+      "आर्कटिक के रेनडियर की आँखें गर्मियों में सुनहरी और सर्दियों में गहरी नीली चमकती हैं, और यह बदलाव उसे अँधेरे में देखने में मदद कर सकता है।",
+      "यह रंग रेटिना के पीछे की आईने जैसी परत से आता है, वही परत जिससे गाड़ी की रोशनी में जानवरों की आँखें चमकती हैं। गर्मियों में यह सुनहरी होती है।",
+      "आर्कटिक की सर्दियों में सूरज हफ़्तों तक क्षितिज के नीचे रह सकता है। रेनडियर की पुतलियाँ पूरी खुली रहती हैं, जिससे संभवतः आँख के अंदर दबाव बढ़ जाता है।",
+      "लगता है यह दबाव आईने वाली परत के रेशों को और पास-पास दबा देता है, जिससे वह नीली हो जाती है। नीला आईना कम रोशनी सीधे बाहर लौटाता है और शायद ज़्यादा रोशनी आँख के अंदर बिखेरता है।",
+      "2013 की टीम ने सर्दियों में रोशनी के प्रति ज़्यादा तेज़ प्रतिक्रिया मापी, जो अँधेरे में शिकारी जानवरों को पहचानने में मदद कर सकती है। लेकिन 2024 की एक समीक्षा कहती है कि संवेदनशीलता का असली बढ़ना अभी साबित नहीं हुआ है।",
+      "तो नीला बदलाव सच है, लेकिन यह कितनी मदद करता है, इस पर अभी शोध चल रहा है।"
+    ]
+  },
+  "clips": [
+    [
+      35059523,
+      17979403,
+      17599026
+    ],
+    [
+      35059521,
+      37038558,
+      31373268
+    ],
+    [
+      29171291
+    ],
+    [
+      26988061,
+      37302691
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 1,
+      "path": "queue/assets/032_reindeer_gold_eyes.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 2,
+      "cut_index": 0,
+      "path": "queue/assets/032_reindeer_blue_eyes.jpg",
+      "required": false
+    }
+  ]
+}

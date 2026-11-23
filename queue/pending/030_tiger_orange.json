@@ -1,0 +1,160 @@
+{
+  "author": "claude",
+  "animal_key": "tiger_orange",
+  "display": "Tigers",
+  "single": "tiger",
+  "category": "mammal",
+  "angle": "intelligence_senses",
+  "format": "why_question",
+  "hook": "DEER CAN'T SEE TIGER ORANGE",
+  "intro": "A bright orange tiger should stand out in a green forest. But to the deer it hunts, it may barely show up at all.",
+  "facts": [
+    "Most people see color with three types of cone cells. Deer have only two, which makes them red-green colorblind.",
+    "To a deer, orange and green look much the same. So a tiger that's orange to us can match the green leaves for its prey.",
+    "That matters, because mammal fur almost never comes in green. Red and orange pigments are common in mammals, but green ones aren't. Even a green-looking sloth gets its tint from algae in its fur.",
+    "In a 2019 University of Bristol study, people searched scenes edited to mimic two-color vision. Color strongly affected how fast hidden targets were found, while full color vision broke camouflage better."
+  ],
+  "outro": "So the orange that stands out to us can disappear into the leaves for a deer.",
+  "title_en": "Why Are Tigers Orange? 🤔",
+  "title_ko": "호랑이는 왜 주황색일까? 🤔",
+  "description_en": "To people with typical color vision, a tiger looks bright orange. But its prey, such as deer, have dichromatic (two-color) vision and can't tell orange from green, so to them the tiger appears green, University of Bristol researchers say (Fennell et al., Journal of the Royal Society Interface, 2019). Mammals rarely have green coloration: red pigments are common in mammal coats while greens aren't, and sloths get their green tint from algae growing in their fur. In the study's tests, using images that simulated two-color vision, color strongly affected how quickly observers detected a hidden target, while observers with three-color vision like most humans were better at breaking camouflage. #tiger #tigers #animals #wildlife #animalfacts",
+  "description_ko": "일반적인 색각을 가진 사람에게 호랑이는 선명한 주황색으로 보입니다. 하지만 사슴 같은 먹잇감은 이색형 색각이라 주황색과 초록색을 구별하지 못해, 호랑이가 초록색으로 보인다고 브리스톨대학교 연구진은 설명합니다(Fennell 외, Journal of the Royal Society Interface, 2019). 포유류가 초록색을 띠는 경우는 드뭅니다. 포유류 털에는 붉은 색소가 흔하지만 초록 색소는 그렇지 않으며, 나무늘보가 초록빛을 띠는 것도 털에 사는 조류(藻類) 때문입니다. 이색형 색각을 모의한 이미지로 한 실험에서 색은 숨은 대상을 찾는 속도에 크게 영향을 줬고, 대부분의 사람처럼 삼색형 색각을 가진 관찰자는 위장을 더 잘 간파했습니다. #호랑이 #동물 #야생동물 #동물상식 #위장",
+  "comment": "Would you trade your color vision to see the forest like a deer for a day? 🐅",
+  "tags": [
+    "shorts",
+    "animals",
+    "tiger",
+    "tigers",
+    "big cats",
+    "camouflage",
+    "animal facts",
+    "wildlife",
+    "did you know",
+    "trivia"
+  ],
+  "pexels_keywords": [
+    "tiger",
+    "tigers",
+    "tiger close up",
+    "tiger walking",
+    "tiger grass",
+    "deer"
+  ],
+  "fact_keywords": [
+    "tiger close up",
+    "deer forest",
+    "tiger walking",
+    "tiger grass"
+  ],
+  "localizations": {
+    "ko": {
+      "title": "호랑이는 왜 주황색일까? 🤔",
+      "description": "일반적인 색각을 가진 사람에게 호랑이는 선명한 주황색으로 보입니다. 하지만 사슴 같은 먹잇감은 이색형 색각이라 주황색과 초록색을 구별하지 못해, 호랑이가 초록색으로 보인다고 브리스톨대학교 연구진은 설명합니다(Fennell 외, Journal of the Royal Society Interface, 2019). 포유류가 초록색을 띠는 경우는 드뭅니다. 포유류 털에는 붉은 색소가 흔하지만 초록 색소는 그렇지 않으며, 나무늘보가 초록빛을 띠는 것도 털에 사는 조류(藻類) 때문입니다. 이색형 색각을 모의한 이미지로 한 실험에서 색은 숨은 대상을 찾는 속도에 크게 영향을 줬고, 대부분의 사람처럼 삼색형 색각을 가진 관찰자는 위장을 더 잘 간파했습니다. #호랑이 #동물 #야생동물 #동물상식 #위장"
+    },
+    "ja": {
+      "title": "トラはなぜオレンジ色なの？🤔",
+      "description": "一般的な色覚を持つ人には、トラはあざやかなオレンジ色に見えます。しかし、シカなどの獲物は2色型色覚で、オレンジと緑を区別できないため、トラは緑色に見えるとブリストル大学の研究チームは説明しています（Fennell ほか, Journal of the Royal Society Interface, 2019年）。哺乳類が緑色をしていることはめったにありません。哺乳類の毛には赤い色素がよく見られますが、緑の色素は一般的ではなく、ナマケモノが緑っぽく見えるのも毛に生える藻のためです。2色型色覚を模した画像を使った実験では、色が隠れた標的を見つける速さに大きく影響し、多くの人のような3色型色覚の観察者はカモフラージュを見破るのが得意でした。#トラ #動物 #野生動物 #動物雑学 #カモフラージュ"
+    },
+    "es": {
+      "title": "¿Por qué los tigres son naranjas? 🤔",
+      "description": "Para las personas con visión del color típica, un tigre es de un naranja intenso. Pero sus presas, como los ciervos, tienen visión dicromática (de dos colores) y no distinguen el naranja del verde, así que para ellas el tigre se ve verde, según investigadores de la Universidad de Bristol (Fennell et al., Journal of the Royal Society Interface, 2019). Los mamíferos rara vez tienen coloración verde: los pigmentos rojos son comunes en el pelaje de los mamíferos, pero los verdes no, y los perezosos deben su tono verde a algas que crecen en su pelo. En las pruebas del estudio, con imágenes que simulaban la visión de dos colores, el color influyó mucho en la rapidez con que se detectaba un objetivo oculto, mientras que los observadores con visión de tres colores, como la mayoría de las personas, detectaban mejor el camuflaje. #tigre #tigres #animales #fauna #datoscuriosos"
+    },
+    "pt": {
+      "title": "Por que os tigres são laranja? 🤔",
+      "description": "Para pessoas com visão de cores típica, o tigre é laranja vivo. Mas suas presas, como os cervos, têm visão dicromática (de duas cores) e não distinguem laranja de verde, então para elas o tigre parece verde, segundo pesquisadores da Universidade de Bristol (Fennell et al., Journal of the Royal Society Interface, 2019). Mamíferos raramente têm coloração verde: pigmentos vermelhos são comuns na pelagem dos mamíferos, mas os verdes não, e as preguiças devem seu tom esverdeado a algas que crescem no pelo. Nos testes do estudo, com imagens que simulavam a visão de duas cores, a cor influenciou muito a rapidez com que um alvo escondido era detectado, enquanto observadores com visão de três cores, como a maioria das pessoas, percebiam melhor a camuflagem. #tigre #tigres #animais #vidaselvagem #curiosidades"
+    },
+    "de": {
+      "title": "Warum sind Tiger orange? 🤔",
+      "description": "Menschen mit typischem Farbsehen erscheint ein Tiger leuchtend orange. Seine Beute, etwa Hirsche, sieht aber dichromatisch (zweifarbig) und kann Orange nicht von Grün unterscheiden. Deshalb wirkt der Tiger für sie grün, sagen Forschende der University of Bristol (Fennell et al., Journal of the Royal Society Interface, 2019). Grüne Färbung ist bei Säugetieren selten: Rote Pigmente sind in Säugetierfellen häufig, grüne nicht, und Faultiere verdanken ihren grünlichen Ton Algen, die in ihrem Fell wachsen. In den Tests der Studie mit Bildern, die zweifarbiges Sehen simulierten, beeinflusste die Farbe stark, wie schnell ein verstecktes Ziel entdeckt wurde, während Beobachter mit dreifarbigem Sehen wie die meisten Menschen Tarnung besser durchschauten. #tiger #tiere #wildtiere #tarnung #tierfakten"
+    },
+    "fr": {
+      "title": "Pourquoi les tigres sont-ils orange ? 🤔",
+      "description": "Pour les personnes à la vision des couleurs typique, le tigre est d'un orange éclatant. Mais ses proies, comme les cerfs, ont une vision dichromatique (à deux couleurs) et ne distinguent pas l'orange du vert : pour elles, le tigre paraît vert, selon des chercheurs de l'université de Bristol (Fennell et al., Journal of the Royal Society Interface, 2019). Les mammifères sont rarement verts : les pigments rouges sont courants dans leur pelage, les verts non, et les paresseux doivent leur teinte verte à des algues qui poussent dans leurs poils. Dans les tests de l'étude, avec des images simulant une vision à deux couleurs, la couleur influençait fortement la vitesse à laquelle une cible cachée était repérée, tandis que les observateurs à vision trichromatique, comme la plupart des humains, déjouaient mieux le camouflage. #tigre #tigres #animaux #faune #anecdotes"
+    },
+    "hi": {
+      "title": "बाघ नारंगी क्यों होते हैं? 🤔",
+      "description": "सामान्य रंग-दृष्टि वाले लोगों को बाघ चटक नारंगी दिखता है। लेकिन उसके शिकार, जैसे हिरण, द्विवर्णी (दो-रंगी) दृष्टि वाले होते हैं और नारंगी व हरे में फ़र्क़ नहीं कर पाते, इसलिए ब्रिस्टल विश्वविद्यालय के शोधकर्ताओं के अनुसार उन्हें बाघ हरा दिखता है (Fennell et al., Journal of the Royal Society Interface, 2019)। स्तनधारी शायद ही कभी हरे होते हैं: उनके फ़र में लाल रंगद्रव्य आम हैं, हरे नहीं, और स्लॉथ का हरापन उसके बालों में उगने वाले शैवाल से आता है। अध्ययन में दो-रंगी दृष्टि की नक़ल करने वाली तस्वीरों के परीक्षणों में रंग ने इस पर गहरा असर डाला कि छिपा लक्ष्य कितनी जल्दी दिखा, जबकि ज़्यादातर इंसानों जैसी तीन-रंगी दृष्टि वाले पर्यवेक्षक छलावरण को बेहतर पकड़ पाए। #tiger #animals #बाघ #जानवर #रोचकतथ्य"
+    }
+  },
+  "captions": {
+    "ko": [
+      "선명한 주황색 호랑이는 초록 숲에서 눈에 확 띌 것 같습니다. 하지만 호랑이가 사냥하는 사슴 눈에는 거의 띄지 않을 수 있습니다.",
+      "대부분의 사람은 세 종류의 원뿔세포로 색을 봅니다. 사슴은 두 종류뿐이라 적록색맹입니다.",
+      "사슴에게 주황색과 초록색은 거의 같아 보입니다. 그래서 우리 눈에 주황색인 호랑이가 먹잇감에게는 초록 잎과 비슷해 보일 수 있습니다.",
+      "이게 중요한 건 포유류 털이 초록색인 경우가 거의 없기 때문입니다. 붉은색과 주황색 색소는 포유류에 흔하지만 초록 색소는 그렇지 않습니다. 초록빛 나무늘보도 털에 사는 녹조류 때문에 그 색을 띱니다.",
+      "2019년 브리스톨대학교 연구에서 사람들은 이색형 색각을 흉내 내도록 편집한 장면에서 숨은 대상을 찾았습니다. 찾는 속도는 색에 크게 좌우됐고, 온전한 색각은 위장을 더 잘 간파했습니다.",
+      "우리 눈에 확 띄는 주황색이 사슴에게는 나뭇잎 속으로 사라질 수 있는 겁니다."
+    ],
+    "ja": [
+      "あざやかなオレンジ色のトラは、緑の森では目立ちそうです。でも、トラが狩るシカの目には、ほとんど目立たないかもしれません。",
+      "多くの人は3種類の錐体細胞で色を見ています。シカは2種類しかないので、赤と緑の区別がつきにくいのです。",
+      "シカにとって、オレンジと緑はほとんど同じに見えます。だから私たちにはオレンジのトラも、獲物には緑の葉にまぎれて見えることがあるのです。",
+      "これが大事なのは、哺乳類の毛がほとんど緑にならないからです。赤やオレンジの色素は哺乳類によくありますが、緑の色素はそうではありません。緑っぽいナマケモノも、毛に生える藻であの色になっています。",
+      "2019年のブリストル大学の研究では、人が2色型色覚をまねて加工した画像の中から隠れた標的を探しました。見つける速さは色に大きく左右され、ふつうの色覚のほうがカモフラージュを見破るのが得意でした。",
+      "私たちには目立つオレンジも、シカにとっては木の葉の中に消えてしまうことがあるのです。"
+    ],
+    "es": [
+      "Un tigre naranja brillante debería destacar en un bosque verde. Pero para los ciervos que caza, quizá apenas se note.",
+      "La mayoría de las personas ve el color con tres tipos de conos. Los ciervos solo tienen dos, así que les cuesta distinguir el rojo del verde.",
+      "Para un ciervo, el naranja y el verde se ven casi iguales. Así que un tigre que a nosotros nos parece naranja puede confundirse con las hojas verdes a ojos de su presa.",
+      "Eso importa, porque el pelaje de los mamíferos casi nunca es verde. Los pigmentos rojos y naranjas son comunes en los mamíferos, pero los verdes no. Incluso un perezoso de aspecto verde debe ese tono a algas en su pelo.",
+      "En un estudio de 2019 de la Universidad de Bristol, varias personas buscaron objetivos en escenas editadas para imitar la visión de dos colores. El color influyó mucho en lo rápido que se encontraban, y la visión de tres colores detectaba mejor el camuflaje.",
+      "Así que el naranja que a nosotros nos salta a la vista puede desaparecer entre las hojas para un ciervo."
+    ],
+    "pt": [
+      "Um tigre laranja vivo deveria se destacar numa floresta verde. Mas, para os cervos que ele caça, talvez quase não apareça.",
+      "A maioria das pessoas vê cores com três tipos de cones. Os cervos têm só dois, o que torna difícil para eles distinguir vermelho de verde.",
+      "Para um cervo, laranja e verde parecem quase iguais. Então um tigre que é laranja para nós pode se confundir com as folhas verdes aos olhos da presa.",
+      "Isso importa, porque pelo de mamífero quase nunca é verde. Pigmentos vermelhos e laranja são comuns em mamíferos, mas os verdes não. Até uma preguiça esverdeada deve essa cor a algas no pelo.",
+      "Num estudo de 2019 da Universidade de Bristol, pessoas procuraram alvos em cenas editadas para imitar a visão de duas cores. A cor influenciou muito a rapidez para achá-los, e a visão de três cores percebia melhor a camuflagem.",
+      "Então o laranja que salta aos nossos olhos pode sumir entre as folhas para um cervo."
+    ],
+    "de": [
+      "Ein leuchtend oranger Tiger müsste in einem grünen Wald auffallen. Doch für die Hirsche, die er jagt, ist er vielleicht kaum zu sehen.",
+      "Die meisten Menschen sehen Farben mit drei Arten von Zapfen. Hirsche haben nur zwei und sind deshalb rot-grün-blind.",
+      "Für einen Hirsch sehen Orange und Grün fast gleich aus. Ein Tiger, der für uns orange ist, kann für seine Beute also mit grünem Laub verschmelzen.",
+      "Das ist wichtig, denn grünes Fell gibt es bei Säugetieren so gut wie nie. Rote und orange Pigmente sind bei Säugetieren häufig, grüne nicht. Selbst ein grünlich wirkendes Faultier verdankt seinen Ton Algen im Fell.",
+      "In einer Studie der University of Bristol von 2019 suchten Menschen in Szenen, die zweifarbiges Sehen nachahmten. Die Farbe beeinflusste stark, wie schnell versteckte Ziele gefunden wurden, und volles Farbsehen durchschaute Tarnung besser.",
+      "Das Orange, das uns ins Auge springt, kann für einen Hirsch also im Laub verschwinden."
+    ],
+    "fr": [
+      "Un tigre orange vif devrait ressortir dans une forêt verte. Pourtant, pour les cerfs qu'il chasse, il se remarque peut-être à peine.",
+      "La plupart des gens voient les couleurs grâce à trois types de cônes. Les cerfs n'en ont que deux, ce qui les empêche de bien distinguer le rouge du vert.",
+      "Pour un cerf, l'orange et le vert se ressemblent beaucoup. Un tigre orange à nos yeux peut donc se confondre avec les feuilles vertes pour sa proie.",
+      "C'est important, car le pelage des mammifères n'est presque jamais vert. Les pigments rouges et orange sont courants chez les mammifères, mais pas les verts. Même un paresseux d'aspect verdâtre doit cette teinte à des algues dans ses poils.",
+      "Dans une étude de l'université de Bristol en 2019, des participants cherchaient des cibles dans des scènes retouchées pour imiter une vision à deux couleurs. La couleur influençait fortement la vitesse de détection, et la vision complète des couleurs déjouait mieux le camouflage.",
+      "L'orange qui nous saute aux yeux peut donc disparaître dans les feuilles pour un cerf."
+    ],
+    "hi": [
+      "चटक नारंगी बाघ को हरे जंगल में साफ़ दिखना चाहिए। लेकिन जिन हिरणों का वह शिकार करता है, उन्हें शायद वह मुश्किल से दिखे।",
+      "ज़्यादातर लोग तीन तरह की शंकु कोशिकाओं से रंग देखते हैं। हिरणों में सिर्फ़ दो होती हैं, इसलिए वे लाल और हरे में ठीक से फ़र्क़ नहीं कर पाते।",
+      "हिरण को नारंगी और हरा लगभग एक जैसे दिखते हैं। इसलिए जो बाघ हमें नारंगी दिखता है, वह अपने शिकार को हरी पत्तियों जैसा लग सकता है।",
+      "यह अहम है, क्योंकि स्तनधारियों का फ़र लगभग कभी हरा नहीं होता। लाल और नारंगी रंगद्रव्य स्तनधारियों में आम हैं, लेकिन हरे नहीं। हरा दिखने वाला स्लॉथ भी यह रंग अपने बालों में उगे शैवाल से पाता है।",
+      "2019 में ब्रिस्टल विश्वविद्यालय के एक अध्ययन में लोगों ने दो-रंगी दृष्टि की नक़ल करने वाले दृश्यों में छिपे लक्ष्य खोजे। उन्हें ढूँढने की रफ़्तार पर रंग का गहरा असर था, और पूरी रंग-दृष्टि छलावरण को बेहतर पकड़ पाई।",
+      "तो जो नारंगी हमें साफ़ दिखता है, वह हिरण के लिए पत्तियों में गुम हो सकता है।"
+    ]
+  },
+  "clips": [
+    [
+      30245161,
+      15953921,
+      32313378
+    ],
+    [
+      35899554,
+      37332500,
+      34955701
+    ],
+    [
+      30263143,
+      35633788,
+      30139743
+    ],
+    [
+      31739999,
+      30531389,
+      18201427,
+      35633866
+    ]
+  ]
+}
