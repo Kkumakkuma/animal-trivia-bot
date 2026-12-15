@@ -1,0 +1,175 @@
+{
+  "author": "claude",
+  "animal_key": "penguin_spiky_tongue",
+  "display": "Penguins",
+  "single": "penguin",
+  "category": "bird",
+  "angle": "anatomy_superpower",
+  "format": "classic_trivia",
+  "hook": "PENGUINS HAVE SPIKY TONGUES",
+  "intro": "A penguin's tongue is covered with stiff spikes that point back toward its throat.",
+  "facts": [
+    "That may help keep a slippery fish from sliding back out as the penguin swallows it whole.",
+    "But when scientists examined four penguin species, they found no taste buds on their tongues. Your tongue has thousands.",
+    "A separate DNA study looked at five penguin species. None had working genes for sweet or bitter taste receptors. They may still taste salty and sour.",
+    "One more loss puzzled the researchers, because penguins eat fish. Their genes for umami, the savory taste in fish and meat, don't work either."
+  ],
+  "outro": "So a penguin may swallow a whole fish without tasting what makes it savory.",
+  "title_en": "Penguins Have Spiky Tongues 😳",
+  "title_ko": "펭귄 혀에는 가시가 돋아 있다 😳",
+  "description_en": "A 1998 anatomical study of four penguin species described large, spine-like papillae that point back toward the throat and densely cover the upper surface of the tongue, apparently helping to catch fish (Kobayashi et al., Archives of Histology and Cytology 1998). That study found no taste buds in the tongues examined (as cited by Zhao, Li & Zhang, Current Biology 2015), and a 2014 study of Magellanic penguins also observed no taste buds in the tongue papillae (Guimarães et al., Acta Scientiarum Biological Sciences 2014). Birds can also have taste buds elsewhere in the mouth. The human tongue has several thousand taste buds (University of Michigan). A 2015 genetic study found that all five penguin species examined (Adélie, emperor, chinstrap, rockhopper and king) lack functional genes for the sweet, umami and bitter taste receptors; umami and bitter were likely lost in the common ancestor of today's penguins, while the sweet receptor gene was lost earlier in bird evolution (Zhao, Li & Zhang 2015). Genetic evidence suggests penguins may still detect salty and sour tastes, though behavioral tests are needed to confirm this. 'Penguins eat fish, so you would guess that they need the umami receptor genes, but for some reason they don't have them,' said senior author Jianzhi Zhang of the University of Michigan. One proposed explanation is cold: Trpm5, a protein required for sweet, umami and bitter taste signals, is less active at lower temperatures, but whether this explains the loss of bitter and umami taste is still uncertain. #penguin #penguins #animals #wildlife #animalfacts",
+  "description_ko": "1998년 해부학 연구는 펭귄 네 종의 혀 윗면을 목구멍 쪽으로 향한 크고 가시 같은 돌기(유두)가 빽빽하게 덮고 있으며, 물고기를 잡는 데 도움이 되는 것으로 보인다고 기술했습니다(Kobayashi 외, Archives of Histology and Cytology 1998). 이 연구에서 조사한 혀에서는 맛봉오리가 발견되지 않았고(Zhao, Li & Zhang, Current Biology 2015 인용), 2014년 마젤란펭귄 연구에서도 혀의 돌기에서 맛봉오리가 관찰되지 않았습니다(Guimarães 외, Acta Scientiarum Biological Sciences 2014). 새는 입안의 다른 곳에도 맛봉오리가 있을 수 있습니다. 사람의 혀에는 맛봉오리가 수천 개 있습니다(미시간대). 2015년 유전자 연구에서는 조사한 펭귄 다섯 종(아델리·황제·턱끈·바위뛰기·임금펭귄) 모두 단맛·감칠맛(우마미)·쓴맛 수용체 유전자가 제 기능을 하지 않았습니다. 감칠맛과 쓴맛은 오늘날 펭귄의 공통 조상에서 사라졌을 가능성이 크고, 단맛 수용체 유전자는 그보다 앞서 새의 진화 과정에서 사라졌습니다(Zhao, Li & Zhang 2015). 유전적 근거로 보면 펭귄은 짠맛과 신맛을 여전히 느낄 수 있을지도 모르지만, 확인하려면 행동 실험이 필요합니다. 미시간대의 책임 저자 장젠즈(Jianzhi Zhang)는 '펭귄은 물고기를 먹으니 감칠맛 수용체 유전자가 필요하리라 짐작하겠지만, 어째서인지 그 유전자가 없다'고 말했습니다. 한 가지 가설은 추위입니다. 단맛·감칠맛·쓴맛 신호에 꼭 필요한 단백질 Trpm5는 온도가 낮을수록 덜 활발한데, 이것이 쓴맛과 감칠맛을 잃은 이유인지는 아직 확실하지 않습니다. #펭귄 #동물 #동물상식",
+  "comment": "Which surprised you more: the spiky tongue, or that penguins may not taste umami? 🐧",
+  "tags": [
+    "shorts",
+    "animals",
+    "penguin",
+    "penguins",
+    "penguin tongue",
+    "taste",
+    "umami",
+    "birds",
+    "wildlife",
+    "animal facts",
+    "did you know",
+    "trivia"
+  ],
+  "pexels_keywords": [
+    "penguin",
+    "penguins",
+    "penguin close up",
+    "penguin open beak",
+    "king penguin",
+    "penguin colony"
+  ],
+  "fact_keywords": [
+    "penguin close up",
+    "king penguin",
+    "penguins walking beach",
+    "penguin swimming"
+  ],
+  "localizations": {
+    "ko": {
+      "title": "펭귄 혀에는 가시가 돋아 있다 😳",
+      "description": "1998년 해부학 연구는 펭귄 네 종의 혀 윗면을 목구멍 쪽으로 향한 크고 가시 같은 돌기(유두)가 빽빽하게 덮고 있으며, 물고기를 잡는 데 도움이 되는 것으로 보인다고 기술했습니다(Kobayashi 외, Archives of Histology and Cytology 1998). 이 연구에서 조사한 혀에서는 맛봉오리가 발견되지 않았고(Zhao, Li & Zhang, Current Biology 2015 인용), 2014년 마젤란펭귄 연구에서도 혀의 돌기에서 맛봉오리가 관찰되지 않았습니다(Guimarães 외, Acta Scientiarum Biological Sciences 2014). 새는 입안의 다른 곳에도 맛봉오리가 있을 수 있습니다. 사람의 혀에는 맛봉오리가 수천 개 있습니다(미시간대). 2015년 유전자 연구에서는 조사한 펭귄 다섯 종(아델리·황제·턱끈·바위뛰기·임금펭귄) 모두 단맛·감칠맛(우마미)·쓴맛 수용체 유전자가 제 기능을 하지 않았습니다. 감칠맛과 쓴맛은 오늘날 펭귄의 공통 조상에서 사라졌을 가능성이 크고, 단맛 수용체 유전자는 그보다 앞서 새의 진화 과정에서 사라졌습니다(Zhao, Li & Zhang 2015). 유전적 근거로 보면 펭귄은 짠맛과 신맛을 여전히 느낄 수 있을지도 모르지만, 확인하려면 행동 실험이 필요합니다. 미시간대의 책임 저자 장젠즈(Jianzhi Zhang)는 '펭귄은 물고기를 먹으니 감칠맛 수용체 유전자가 필요하리라 짐작하겠지만, 어째서인지 그 유전자가 없다'고 말했습니다. 한 가지 가설은 추위입니다. 단맛·감칠맛·쓴맛 신호에 꼭 필요한 단백질 Trpm5는 온도가 낮을수록 덜 활발한데, 이것이 쓴맛과 감칠맛을 잃은 이유인지는 아직 확실하지 않습니다. #펭귄 #동물 #동물상식"
+    },
+    "ja": {
+      "title": "ペンギンの舌はトゲだらけ 😳",
+      "description": "1998年の解剖学的研究は、ペンギン4種の舌の上面を、のどの方を向いた大きなトゲ状の乳頭がびっしり覆っており、魚を捕らえるのに役立っているとみられると報告しました（Kobayashi ほか, Archives of Histology and Cytology 1998）。この研究で調べた舌では味蕾が見つからず（Zhao, Li & Zhang, Current Biology 2015 による引用）、2014年のマゼランペンギンの研究でも舌の乳頭に味蕾は観察されませんでした（Guimarães ほか, Acta Scientiarum Biological Sciences 2014）。鳥は口の中のほかの場所にも味蕾を持つことがあります。人の舌には数千個の味蕾があります（ミシガン大学）。2015年の遺伝子研究では、調べたペンギン5種（アデリー・コウテイ・ヒゲ・イワトビ・キング）すべてで、甘味・うま味・苦味の受容体遺伝子が機能していませんでした。うま味と苦味は現生ペンギンの共通祖先で失われた可能性が高く、甘味の受容体遺伝子はそれより前の鳥類の進化の過程で失われました（Zhao, Li & Zhang 2015）。遺伝子の証拠からは、ペンギンは塩味と酸味をまだ感じられるかもしれませんが、確かめるには行動実験が必要です。ミシガン大学の責任著者ジェンジー・ジャン（Jianzhi Zhang）は「ペンギンは魚を食べるので、うま味の受容体遺伝子が必要だと思うだろうが、なぜかそれを持っていない」と述べています。仮説の一つは寒さです。甘味・うま味・苦味の信号に欠かせないタンパク質Trpm5は低温ほど働きが弱まりますが、これが苦味とうま味を失った理由かどうかはまだわかっていません。#ペンギン #動物 #雑学"
+    },
+    "es": {
+      "title": "Los pingüinos tienen la lengua llena de púas 😳",
+      "description": "Un estudio anatómico de 1998 con cuatro especies de pingüinos describió grandes papilas en forma de púa que apuntan hacia la garganta y cubren densamente la superficie superior de la lengua, al parecer para ayudar a atrapar peces (Kobayashi et al., Archives of Histology and Cytology 1998). Ese estudio no encontró botones gustativos en las lenguas examinadas (según citan Zhao, Li y Zhang, Current Biology 2015), y un estudio de 2014 con pingüinos de Magallanes tampoco observó botones gustativos en las papilas de la lengua (Guimarães et al., Acta Scientiarum Biological Sciences 2014). Las aves también pueden tener botones gustativos en otras partes de la boca. La lengua humana tiene varios miles de botones gustativos (Universidad de Míchigan). Un estudio genético de 2015 halló que las cinco especies de pingüinos examinadas (Adelia, emperador, barbijo, de penacho amarillo y rey) carecen de genes funcionales para los receptores del sabor dulce, umami y amargo; el umami y el amargo probablemente se perdieron en el ancestro común de los pingüinos actuales, mientras que el gen del receptor del dulce se perdió antes en la evolución de las aves (Zhao, Li y Zhang 2015). La evidencia genética sugiere que los pingüinos aún podrían percibir lo salado y lo ácido, aunque hacen falta pruebas de comportamiento para confirmarlo. «Los pingüinos comen pescado, así que uno pensaría que necesitan los genes del receptor del umami, pero por alguna razón no los tienen», dijo Jianzhi Zhang, autor sénior del estudio, de la Universidad de Míchigan. Una explicación propuesta es el frío: Trpm5, una proteína necesaria para las señales del dulce, el umami y el amargo, es menos activa a temperaturas más bajas, pero aún no se sabe si eso explica la pérdida del amargo y el umami. #pingüino #animales #curiosidades"
+    },
+    "pt": {
+      "title": "Pinguins têm a língua cheia de espinhos 😳",
+      "description": "Um estudo anatômico de 1998 com quatro espécies de pinguins descreveu grandes papilas em forma de espinho que apontam para a garganta e cobrem densamente a superfície superior da língua, aparentemente ajudando a capturar peixes (Kobayashi et al., Archives of Histology and Cytology 1998). Esse estudo não encontrou botões gustativos nas línguas examinadas (conforme citado por Zhao, Li e Zhang, Current Biology 2015), e um estudo de 2014 com pinguins-de-magalhães também não observou botões gustativos nas papilas da língua (Guimarães et al., Acta Scientiarum Biological Sciences 2014). As aves também podem ter botões gustativos em outras partes da boca. A língua humana tem vários milhares de botões gustativos (Universidade de Michigan). Um estudo genético de 2015 constatou que as cinco espécies de pinguins examinadas (adélia, imperador, de-barbicha, saltador-da-rocha e rei) não têm genes funcionais para os receptores dos gostos doce, umami e amargo; o umami e o amargo provavelmente se perderam no ancestral comum dos pinguins atuais, enquanto o gene do receptor do doce se perdeu antes, na evolução das aves (Zhao, Li e Zhang 2015). As evidências genéticas sugerem que os pinguins talvez ainda percebam o salgado e o azedo, embora sejam necessários testes de comportamento para confirmar. 'Pinguins comem peixe, então você imaginaria que eles precisam dos genes do receptor de umami, mas por algum motivo eles não os têm', disse o autor sênior Jianzhi Zhang, da Universidade de Michigan. Uma explicação proposta é o frio: a Trpm5, uma proteína necessária para os sinais de doce, umami e amargo, fica menos ativa em temperaturas mais baixas, mas ainda não se sabe se isso explica a perda do amargo e do umami. #pinguim #animais #curiosidades"
+    },
+    "de": {
+      "title": "Pinguine haben stachelige Zungen 😳",
+      "description": "Eine anatomische Studie von 1998 an vier Pinguinarten beschrieb große, stachelartige Papillen, die nach hinten zum Rachen zeigen und die Oberseite der Zunge dicht bedecken; sie helfen offenbar beim Fangen von Fischen (Kobayashi et al., Archives of Histology and Cytology 1998). Auf den untersuchten Zungen fand diese Studie keine Geschmacksknospen (zitiert nach Zhao, Li & Zhang, Current Biology 2015), und auch eine Studie von 2014 an Magellanpinguinen fand in den Zungenpapillen keine Geschmacksknospen (Guimarães et al., Acta Scientiarum Biological Sciences 2014). Vögel können Geschmacksknospen auch an anderen Stellen im Mund haben. Die menschliche Zunge hat mehrere Tausend Geschmacksknospen (University of Michigan). Eine genetische Studie von 2015 ergab, dass allen fünf untersuchten Pinguinarten (Adelie-, Kaiser-, Zügel-, Felsen- und Königspinguin) funktionsfähige Gene für die Rezeptoren für Süß, Umami und Bitter fehlen; Umami und Bitter gingen wahrscheinlich beim gemeinsamen Vorfahren der heutigen Pinguine verloren, das Gen für den Süßrezeptor schon früher in der Evolution der Vögel (Zhao, Li & Zhang 2015). Genetische Hinweise deuten darauf hin, dass Pinguine Salziges und Saures vielleicht noch wahrnehmen können, doch das müssten Verhaltenstests bestätigen. „Pinguine fressen Fisch, man würde also vermuten, dass sie die Gene für den Umami-Rezeptor brauchen, aber aus irgendeinem Grund haben sie sie nicht“, sagte Seniorautor Jianzhi Zhang von der University of Michigan. Eine mögliche Erklärung ist die Kälte: Trpm5, ein Protein, das für Süß-, Umami- und Bittersignale nötig ist, ist bei niedrigeren Temperaturen weniger aktiv; ob das den Verlust von Bitter und Umami erklärt, ist aber noch unklar. #Pinguin #Tiere #Wissen"
+    },
+    "fr": {
+      "title": "Les manchots ont la langue couverte de piquants 😳",
+      "description": "Une étude anatomique de 1998 portant sur quatre espèces de manchots a décrit de grandes papilles en forme d'épines, orientées vers la gorge, qui couvrent densément la face supérieure de la langue et aident apparemment à attraper les poissons (Kobayashi et al., Archives of Histology and Cytology 1998). Cette étude n'a trouvé aucun bourgeon du goût sur les langues examinées (cité par Zhao, Li et Zhang, Current Biology 2015), et une étude de 2014 sur des manchots de Magellan n'a pas non plus observé de bourgeons du goût dans les papilles de la langue (Guimarães et al., Acta Scientiarum Biological Sciences 2014). Les oiseaux peuvent aussi avoir des bourgeons du goût ailleurs dans la bouche. La langue humaine en compte plusieurs milliers (Université du Michigan). Une étude génétique de 2015 a montré que les cinq espèces de manchots examinées (Adélie, empereur, à jugulaire, gorfou sauteur et royal) n'ont pas de gènes fonctionnels pour les récepteurs du sucré, de l'umami et de l'amer ; l'umami et l'amer ont probablement disparu chez l'ancêtre commun des manchots actuels, tandis que le gène du récepteur du sucré avait disparu plus tôt dans l'évolution des oiseaux (Zhao, Li et Zhang 2015). Les données génétiques suggèrent que les manchots perçoivent peut-être encore le salé et l'acide, mais des tests comportementaux sont nécessaires pour le confirmer. « Les manchots mangent du poisson, on pourrait donc penser qu'ils ont besoin des gènes du récepteur de l'umami, mais pour une raison inconnue ils ne les ont pas », a déclaré Jianzhi Zhang, responsable de l'étude, de l'Université du Michigan. Une explication proposée est le froid : Trpm5, une protéine nécessaire aux signaux du sucré, de l'umami et de l'amer, est moins active à plus basse température, mais on ne sait pas encore si cela explique la perte de l'amer et de l'umami. #manchot #animaux #lesavaistu"
+    },
+    "hi": {
+      "title": "पेंगुइन की जीभ पर काँटे होते हैं 😳",
+      "description": "1998 के एक शरीर-रचना अध्ययन में पेंगुइन की चार प्रजातियों की जीभ पर बड़े, काँटे जैसे पैपिला बताए गए, जो पीछे गले की ओर झुके होते हैं और जीभ की ऊपरी सतह को घनी तरह ढकते हैं; ऐसा लगता है कि ये मछली पकड़ने में मदद करते हैं (Kobayashi et al., Archives of Histology and Cytology 1998)। उस अध्ययन में जाँची गई जीभों पर कोई स्वाद कलिका नहीं मिली (Zhao, Li & Zhang, Current Biology 2015 के हवाले से), और 2014 में मैगेलैनिक पेंगुइन पर हुए एक अध्ययन में भी जीभ के पैपिला में स्वाद कलिकाएँ नहीं दिखीं (Guimarães et al., Acta Scientiarum Biological Sciences 2014)। पक्षियों में स्वाद कलिकाएँ मुँह के दूसरे हिस्सों में भी हो सकती हैं। इंसान की जीभ पर कई हज़ार स्वाद कलिकाएँ होती हैं (University of Michigan)। 2015 के एक जेनेटिक अध्ययन में जाँची गई पेंगुइन की पाँचों प्रजातियों (एडेली, एम्परर, चिनस्ट्रैप, रॉकहॉपर और किंग) में मीठे, उमामी और कड़वे स्वाद के रिसेप्टर के कार्यशील जीन नहीं मिले; उमामी और कड़वा स्वाद संभवतः आज के पेंगुइनों के साझा पूर्वज में खो गए, जबकि मीठे स्वाद के रिसेप्टर का जीन पक्षियों के विकास में उससे पहले ही खो गया था (Zhao, Li & Zhang 2015)। जेनेटिक सबूतों से लगता है कि पेंगुइन शायद अब भी नमकीन और खट्टा स्वाद पहचान सकते हैं, हालाँकि इसकी पुष्टि के लिए व्यवहार संबंधी परीक्षण ज़रूरी हैं। अध्ययन के वरिष्ठ लेखक, University of Michigan के Jianzhi Zhang ने कहा, 'पेंगुइन मछली खाते हैं, इसलिए आप सोचेंगे कि उन्हें उमामी रिसेप्टर के जीन चाहिए, पर किसी वजह से वे उनके पास नहीं हैं।' एक प्रस्तावित वजह ठंड है: Trpm5 नाम का प्रोटीन, जो मीठे, उमामी और कड़वे स्वाद के संकेतों के लिए ज़रूरी है, तापमान घटने पर कम सक्रिय होता है, लेकिन क्या इसी से कड़वा और उमामी स्वाद खोया, यह अभी स्पष्ट नहीं है। #पेंगुइन #जानवर #रोचकतथ्य"
+    }
+  },
+  "captions": {
+    "ko": [
+      "펭귄의 혀는 목구멍 쪽을 향한 뻣뻣한 가시로 덮여 있습니다.",
+      "펭귄이 물고기를 통째로 삼킬 때, 미끄러운 물고기가 도로 빠져나가지 않게 하는 데 도움이 될 수 있습니다.",
+      "그런데 과학자들이 펭귄 네 종을 살펴보니 혀에서 맛봉오리가 발견되지 않았습니다. 사람의 혀에는 수천 개가 있습니다.",
+      "별도의 DNA 연구는 펭귄 다섯 종을 조사했습니다. 어느 종에서도 단맛과 쓴맛 수용체 유전자가 작동하지 않았습니다. 짠맛과 신맛은 여전히 느낄 수 있을지도 모릅니다.",
+      "연구진은 또 한 가지가 의아했습니다. 펭귄은 물고기를 먹는데, 생선과 고기의 감칠맛(우마미)을 느끼는 유전자도 작동하지 않기 때문입니다.",
+      "그러니 펭귄은 물고기를 통째로 삼키면서도 그 감칠맛은 못 느낄지도 모릅니다."
+    ],
+    "ja": [
+      "ペンギンの舌は、のどの方を向いた硬いトゲで覆われています。",
+      "ペンギンが魚を丸のみするとき、滑りやすい魚が口から抜け出さないよう助けているのかもしれません。",
+      "ところが、研究者がペンギン4種を調べると、舌に味蕾は見つかりませんでした。人の舌には数千個あります。",
+      "これとは別のDNA研究では、ペンギン5種を調べました。どの種も甘味と苦味の受容体遺伝子が働いていませんでした。塩味と酸味は今も感じられるかもしれません。",
+      "研究チームが不思議に思ったことがもう一つあります。ペンギンは魚を食べるのに、魚や肉のうま味を感じる遺伝子も働いていないのです。",
+      "つまりペンギンは、魚を丸のみしても、そのうま味は感じていないのかもしれません。"
+    ],
+    "es": [
+      "La lengua de un pingüino está cubierta de púas rígidas que apuntan hacia la garganta.",
+      "Eso puede ayudar a que un pez resbaladizo no se le escape mientras se lo traga entero.",
+      "Pero al estudiar cuatro especies de pingüinos, no se encontraron botones gustativos en sus lenguas. En la tuya hay miles.",
+      "Por separado, un estudio de ADN analizó cinco especies de pingüinos. Ninguna tenía genes funcionales para los receptores del dulce o del amargo. Puede que aún perciban lo salado y lo ácido.",
+      "Otra pérdida desconcertó al equipo de investigación, porque los pingüinos comen pescado. Tampoco funcionan sus genes del umami, el gusto sabroso del pescado y la carne.",
+      "Así que puede que un pingüino se trague un pez entero sin percibir lo que lo hace sabroso."
+    ],
+    "pt": [
+      "A língua de um pinguim é coberta de espinhos rígidos que apontam para a garganta.",
+      "Isso pode ajudar a impedir que um peixe escorregadio escape enquanto o pinguim o engole inteiro.",
+      "Mas, nas quatro espécies de pinguins estudadas, não foram encontrados botões gustativos na língua. A sua tem milhares.",
+      "Um estudo de DNA separado analisou cinco espécies de pinguins. Nenhuma tinha genes funcionais para os receptores de doce ou amargo. Talvez ainda sintam o salgado e o azedo.",
+      "Mais uma perda intrigou a equipe de pesquisa, porque pinguins comem peixe. Os genes do umami, o gosto saboroso de peixes e carnes, também não funcionam.",
+      "Então um pinguim pode engolir um peixe inteiro sem sentir o que o torna saboroso."
+    ],
+    "de": [
+      "Die Zunge eines Pinguins ist mit steifen Stacheln bedeckt, die nach hinten zum Rachen zeigen.",
+      "Das hilft vielleicht zu verhindern, dass ein glitschiger Fisch wieder herausrutscht, während der Pinguin ihn ganz verschluckt.",
+      "Doch als vier Pinguinarten untersucht wurden, fand man auf ihren Zungen keine Geschmacksknospen. Deine Zunge hat Tausende.",
+      "Eine separate DNA-Studie untersuchte fünf Pinguinarten. Bei keiner funktionierten die Gene für Süß- oder Bitterrezeptoren. Salziges und Saures schmecken sie vielleicht noch.",
+      "Ein weiterer Verlust gab dem Forschungsteam Rätsel auf, denn Pinguine fressen Fisch. Auch ihre Gene für Umami, den herzhaften Geschmack von Fisch und Fleisch, funktionieren nicht.",
+      "Ein Pinguin verschluckt also vielleicht einen ganzen Fisch, ohne zu schmecken, was ihn herzhaft macht."
+    ],
+    "fr": [
+      "La langue d'un manchot est couverte de piquants rigides orientés vers la gorge.",
+      "Cela aide peut-être à empêcher un poisson glissant de ressortir pendant que le manchot l'avale tout rond.",
+      "Mais quand quatre espèces de manchots ont été examinées, aucun bourgeon du goût n'a été trouvé sur leur langue. La vôtre en compte des milliers.",
+      "Une étude ADN distincte a porté sur cinq espèces de manchots. Aucune n'avait de gènes fonctionnels pour les récepteurs du sucré ou de l'amer. Les manchots perçoivent peut-être encore le salé et l'acide.",
+      "Une autre perte a intrigué l'équipe de recherche, car les manchots mangent du poisson. Leurs gènes de l'umami, ce goût savoureux du poisson et de la viande, ne fonctionnent pas non plus.",
+      "Un manchot avale donc peut-être un poisson entier sans goûter ce qui le rend savoureux."
+    ],
+    "hi": [
+      "पेंगुइन की जीभ सख़्त काँटों से ढकी होती है, जो पीछे गले की ओर झुके होते हैं।",
+      "जब पेंगुइन फिसलन भरी मछली को पूरा निगलता है, तो ये काँटे शायद उसे बाहर फिसलने से रोकने में मदद करते हैं।",
+      "लेकिन जब वैज्ञानिकों ने पेंगुइन की चार प्रजातियों की जाँच की, तो उनकी जीभ पर कोई स्वाद कलिका नहीं मिली। आपकी जीभ पर हज़ारों होती हैं।",
+      "एक अलग DNA अध्ययन में पेंगुइन की पाँच प्रजातियाँ देखी गईं। किसी में भी मीठे या कड़वे स्वाद के रिसेप्टर के कार्यशील जीन नहीं थे। शायद वे अब भी नमकीन और खट्टा स्वाद पहचान सकते हैं।",
+      "एक और बात ने शोध टीम को हैरान किया। पेंगुइन मछली खाते हैं, फिर भी मछली और मांस के खास स्वाद उमामी के रिसेप्टर के जीन भी काम नहीं करते।",
+      "तो हो सकता है कि पेंगुइन पूरी मछली निगल जाए और उसे वह स्वाद महसूस ही न हो जो उसे स्वादिष्ट बनाता है।"
+    ]
+  },
+  "clips": [
+    [
+      12463591,
+      9140354,
+      9116190
+    ],
+    [
+      37331912,
+      40796974,
+      38248203
+    ],
+    [
+      41083383,
+      9116156,
+      9116193
+    ],
+    [
+      9140349,
+      9140345,
+      9116154
+    ]
+  ],
+  "images": [
+    {
+      "fact_index": 0,
+      "cut_index": 1,
+      "path": "queue/assets/036_penguin_tongue_spikes.jpg",
+      "required": false
+    },
+    {
+      "fact_index": 3,
+      "cut_index": 2,
+      "path": "queue/assets/036_penguin_swallow_fish.jpg",
+      "required": false
+    }
+  ]
+}
